@@ -1,0 +1,5 @@
+{
+  "name": "Bill Download",
+  "description": "Quickly search, preview, and download your utility bills using your UID.",
+  "requestFramePermissions": []
+}
